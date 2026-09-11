@@ -1,6 +1,12 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+# [2.2.0](https://github.com/NedcloarBR/biome-config/compare/v2.1.0...v2.2.0) - (2026-09-11)
+
+## Bug Fixes
+
+- **ci:** Asset gerenation in release ([03f9d42](https://github.com/NedcloarBR/biome-config/commit/03f9d4281310e40e0d2efaf7c6ed089a2fd23c19))
+
 # [2.1.0](https://github.com/NedcloarBR/biome-config/compare/v2.0.2...v2.1.0) - (2026-05-28)
 
 ## Features

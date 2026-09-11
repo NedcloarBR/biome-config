@@ -1,6 +1,6 @@
 {
   "name": "@nedcloarbr/biome-config",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "BiomeJS Configuration used by NedcloarBR in their projects",
   "license": "MIT",
   "type": "module",
