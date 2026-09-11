@@ -1,21 +1,17 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.4.16/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
   "files": {
     "includes": [
       "**",
-
       "!**/node_modules",
-
       "!**/dist",
       "!**/out",
       "!**/build",
       "!**/bin",
       "!**/tmp",
       "!**/temp",
-
       "!**/coverage",
       "!**/.nyc_output",
-
       "!**/.next",
       "!**/.nuxt",
       "!**/.output",
@@ -25,7 +21,6 @@
       "!**/.solid",
       "!**/.vinxi",
       "!**/storybook-static",
-
       "!**/.turbo",
       "!**/.cache",
       "!**/.angular",
@@ -35,13 +30,11 @@
       "!**/.wrangler",
       "!**/.serverless",
       "!**/.expo",
-
       "!**/.vscode",
       "!**/.idea",
       "!**/.vs",
       "!**/.fleet",
       "!**/.atom",
-
       "!**/.cursor",
       "!**/.windsurf",
       "!**/.claude",
@@ -51,10 +44,8 @@
       "!**/.aider",
       "!**/.supermaven",
       "!**/.cody",
-
       "!**/.yarn",
       "!**/*.pnp.*",
-
       "!**/generated",
       "!**/__generated__",
       "!**/*.generated.ts",

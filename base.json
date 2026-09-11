@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.4.16/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
   "assist": {
     "actions": {
       "source": {
@@ -95,7 +95,7 @@
         "useAsConstAssertion": "warn",
         "useConst": "error",
         "useConsistentArrayType": {
-          "level": "error",
+          "level": "warn",
           "options": {
             "syntax": "shorthand"
           }
@@ -104,12 +104,16 @@
         "useDefaultParameterLast": "error",
         "useEnumInitializers": "error",
         "useExportType": {
-          "options": {},
+          "options": {
+            "style": "auto"
+          },
           "level": "info",
           "fix": "none"
         },
         "useImportType": {
-          "options": {},
+          "options": {
+            "style": "auto"
+          },
           "level": "info",
           "fix": "none"
         },
