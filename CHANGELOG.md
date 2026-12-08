@@ -1,6 +1,17 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+# [2.3.0](https://github.com/NedcloarBR/biome-config/compare/v2.2.0...v2.3.0) - (2026-12-08)
+
+## Bug Fixes
+
+- **release:** Drop default registry from publishConfig ([f8c23d4](https://github.com/NedcloarBR/biome-config/commit/f8c23d400e1ecf6e543f0b9c9516dba077c757c9))
+- **ci:** Bump .nvmrc to node v22.23.5 ([6c16012](https://github.com/NedcloarBR/biome-config/commit/6c1601252a323acc958d65879bb07719514550ec))
+
+## Features
+
+- Upgrade to biome v2.6.10 and enable new nursery rules ([864b82f](https://github.com/NedcloarBR/biome-config/commit/864b82f75b4d64548eb59c487b0b68a83f991f9e))
+
 # [2.2.0](https://github.com/NedcloarBR/biome-config/compare/v2.1.0...v2.2.0) - (2026-09-11)
 
 ## Bug Fixes
