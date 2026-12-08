@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "css": {
     "formatter": {
       "enabled": true,
@@ -23,6 +23,7 @@
         "useGenericFontNames": "error"
       },
       "complexity": {
+        "noExcessiveSelectorClasses": "warn",
         "noImportantStyles": "error"
       },
       "correctness": {
@@ -48,18 +49,19 @@
         "noUnmatchableAnbSelector": "error"
       },
       "nursery": {
-        "noDeprecatedMediaType": "warn",
-        "noDuplicateSelectors": "error",
-        "noExcessiveSelectorClasses": "warn"
+        "noPseudoElementInFunctionalPseudoClass": "error",
+        "noSelfNestedLayer": "error"
       },
       "style": {
         "noDescendingSpecificity": "warn"
       },
       "suspicious": {
+        "noDeprecatedMediaType": "warn",
         "noDuplicateAtImportRules": "error",
         "noDuplicateCustomProperties": "error",
         "noDuplicateFontNames": "error",
         "noDuplicateProperties": "error",
+        "noDuplicateSelectors": "error",
         "noDuplicateSelectorsKeyframeBlock": "error",
         "noEmptyBlock": "error",
         "noImportantInKeyframe": "error",

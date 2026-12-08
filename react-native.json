@@ -1,15 +1,22 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "extends": [
     "./react.json"
   ],
   "linter": {
     "rules": {
-      "nursery": {
-        "noReactNativeDeepImports": "error",
-        "noReactNativeLiteralColors": "warn",
+      "correctness": {
         "noReactNativeRawText": "error",
         "useReactNativePlatformComponents": "error"
+      },
+      "nursery": {
+        "useReactNativeValidPlatformColors": "error"
+      },
+      "style": {
+        "noReactNativeLiteralColors": "warn"
+      },
+      "suspicious": {
+        "noReactNativeDeepImports": "error"
       }
     }
   }

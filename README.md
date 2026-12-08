@@ -116,7 +116,7 @@ Extends `base`. Enables TypeScript parameter decorators (`@Injectable`, `@Contro
 
 ### `react`
 
-Extends `base` + `html` + `css`. Adds JSX-specific rules: `useSortedClasses` (Tailwind class sorting), `noReactForwardRef` (React 19), `noDangerouslySetInnerHtml`, a11y rules for JSX, and more.
+Extends `base` + `html` + `css`. Adds JSX-specific rules: `useTailwindSortedClasses` (Tailwind class sorting), `noReactForwardRef` (React 19), `noDangerouslySetInnerHtml`, a11y rules for JSX, and more.
 
 ```jsonc
 // biome.json
@@ -142,7 +142,7 @@ Extends `react`. Disables `noDefaultExport` (required for Next.js pages and layo
 
 ### `vue`
 
-Extends `base` + `html` + `css`. Adds all Vue-specific correctness rules (`noVueReservedProps`, `noVueDuplicateKeys`, `noVueSetupPropsReactivityLoss`, etc.) and nursery rules for Vue directives.
+Extends `base` + `html` + `css`. Adds all Vue-specific correctness rules (`noVueReservedProps`, `noVueDuplicateKeys`, `noVueSetupPropsReactivityLoss`, etc.), plus Vue directive rules (`useVueValidVFor`, `noVueVOnNumberValues`, etc.).
 
 ```jsonc
 // biome.json

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "extends": [
     "./base.json",
     "./html.json",
@@ -11,12 +11,21 @@
   "linter": {
     "rules": {
       "a11y": {},
-      "nursery": {
+      "correctness": {
         "noComponentHookFactories": "error",
-        "noJsxLeakedDollar": "warn",
-        "noJsxNamespace": "error",
-        "noReactStringRefs": "error",
-        "useSortedClasses": "error"
+        "noJsxNamespace": "error"
+      },
+      "nursery": {
+        "noInvalidRemoveEventListener": "error",
+        "noLateCurrentTargetAccess": "error",
+        "noLateEventControl": "error",
+        "noReactDirectStateMutation": "error",
+        "noReactObjectTypeAsDefaultProp": "error",
+        "noTailwindConflictingClasses": "error",
+        "noTailwindLegacyImportant": "error",
+        "noTailwindLegacyUtilities": "error",
+        "useTailwindSortedClasses": "error",
+        "useTailwindStaticClassStrings": "error"
       },
       "security": {
         "noDangerouslySetInnerHtml": "error",
@@ -26,7 +35,9 @@
         "noImplicitBoolean": "error"
       },
       "suspicious": {
+        "noJsxLeakedDollar": "warn",
         "noReactForwardRef": "warn",
+        "noReactStringRefs": "error",
         "noSuspiciousSemicolonInJsx": "error"
       }
     }

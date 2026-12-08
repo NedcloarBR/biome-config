@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "extends": [
     "./react.json"
   ],
@@ -7,6 +7,9 @@
     "rules": {
       "correctness": {
         "noNextAsyncClientComponent": "error"
+      },
+      "nursery": {
+        "useNextScriptForGoogleAnalytics": "error"
       },
       "style": {
         "noDefaultExport": "off"

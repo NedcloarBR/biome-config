@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "html": {
     "formatter": {
       "enabled": true,
@@ -33,6 +33,11 @@
         "useValidLang": "error"
       },
       "nursery": {
+        "noMisplacedListElements": "error",
+        "noObsoleteAttributes": "error",
+        "noObsoleteTags": "error"
+      },
+      "security": {
         "useIframeSandbox": "error"
       }
     }

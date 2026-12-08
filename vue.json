@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "extends": [
     "./base.json",
     "./html.json",
@@ -11,18 +11,62 @@
       "correctness": {
         "noVueDataObjectDeclaration": "error",
         "noVueDuplicateKeys": "error",
+        "noVueImportCompilerMacros": "error",
         "noVueReservedKeys": "error",
         "noVueReservedProps": "error",
-        "noVueSetupPropsReactivityLoss": "error"
-      },
-      "nursery": {
-        "noVueImportCompilerMacros": "error",
+        "noVueSetupPropsReactivityLoss": "error",
         "noVueVOnNumberValues": "warn",
-        "useVueNextTickPromise": "error",
         "useVueValidVFor": "error"
       },
+      "nursery": {
+        "noVueAsyncComputed": "error",
+        "noVueDeprecatedConfigKeyCodes": "error",
+        "noVueDeprecatedDeleteSet": "error",
+        "noVueDeprecatedDestroyedLifecycle": "error",
+        "noVueDeprecatedEventsApi": "error",
+        "noVueDeprecatedFilter": "error",
+        "noVueDeprecatedFunctionalTemplate": "error",
+        "noVueDeprecatedHtmlElementIs": "error",
+        "noVueDeprecatedInlineTemplate": "error",
+        "noVueDeprecatedListeners": "error",
+        "noVueDeprecatedModelDefinition": "error",
+        "noVueDeprecatedPropsDefaultThis": "error",
+        "noVueDeprecatedRouterLinkTagProp": "error",
+        "noVueDeprecatedScopeAttribute": "error",
+        "noVueDeprecatedScopedSlots": "error",
+        "noVueDeprecatedSlotAttribute": "error",
+        "noVueDeprecatedSlotScope": "error",
+        "noVueDeprecatedVBindSync": "error",
+        "noVueDeprecatedVIs": "error",
+        "noVueDeprecatedVOnNativeModifier": "error",
+        "noVueDuplicateVElseIf": "error",
+        "noVueExportInScriptSetup": "error",
+        "noVueExposeAfterAwait": "error",
+        "noVueLifecycleAfterAwait": "error",
+        "noVueMutatingProps": "error",
+        "noVueRefObjectReactivityLoss": "error",
+        "noVueRequiredPropWithDefault": "error",
+        "noVueSideEffectsInComputed": "error",
+        "noVueTextareaMustache": "error",
+        "noVueVHtml": "error",
+        "noVueWatchAfterAwait": "error",
+        "useVueComputedPropertyReturn": "error",
+        "useVueRenderReturn": "error",
+        "useVueValidAttributeName": "error",
+        "useVueValidDefaultProp": "error",
+        "useVueValidDefineEmits": "error",
+        "useVueValidDefineOptions": "error",
+        "useVueValidDefineProps": "error",
+        "useVueValidNextTick": "error",
+        "useVueValidVIs": "error",
+        "useVueValidVMemo": "error",
+        "useVueValidVModel": "error",
+        "useVueValidVShow": "error",
+        "useVueValidVSlot": "error"
+      },
       "style": {
-        "noDefaultExport": "off"
+        "noDefaultExport": "off",
+        "useVueNextTickPromise": "error"
       }
     }
   }
