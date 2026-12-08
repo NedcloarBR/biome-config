@@ -68,10 +68,13 @@
   ],
   "packageManager": "yarn@4.9.2",
   "scripts": {
+    "validate": "scripts/validate-configs.sh",
+    "release:plan": "node scripts/release.mjs",
     "release": "release-it",
     "changelog": "git cliff --prepend ./CHANGELOG.md -l --current -c ./cliff.toml -r ."
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.10",
     "release-it": "^19.2.4"
   }
 }
